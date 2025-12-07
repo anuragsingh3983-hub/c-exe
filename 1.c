@@ -3,14 +3,18 @@
 int main()
 {
 
-    int x;
-    printf("X : ");
-    scanf("%d", &x);
-    int y;
-    printf("y : ");
-    scanf("%d", &y);
+    int rows;
+    printf("Enter the rows : ");
+    scanf("%d", &rows);
 
-    printf("The sum of both no. is %d.", x + y);
+    for (int i = 0; i < rows; i++)
+    {
+        for (int j = 0; j < i + 1; j++)
+        {
+            printf("%d", j);
+        }
+        printf("\n");
+    }
 
     return 0;
 }
